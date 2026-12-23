@@ -9,12 +9,25 @@ Live preview: https://britquality.vercel.app
 Plain HTML, CSS and JavaScript, bundled with [Vite](https://vitejs.dev/). No framework.
 
 ```
-index.html        page markup (header, nav + dropdowns, all sections, footer)
-src/style.css     design tokens + all styles (desktop, tablet, mobile)
-src/main.js       interactions: dropdowns, mobile menu, journey cards,
-                  footprint accordion, marquees, counters, scroll animations
-public/assets/    images, icons and logos (served as /assets/...)
+quality-and-manufacturing.html   Quality & Manufacturing page  → /quality-and-manufacturing
+index.html                       placeholder homepage, redirects to Quality & Manufacturing for now
+src/style.css                    design tokens + all styles (desktop, tablet, mobile)
+src/main.js                      interactions: dropdowns, mobile menu, journey cards,
+                                 footprint accordion, marquees, counters, scroll animations
+public/assets/                   images, icons and logos (served as /assets/...)
+vite.config.js                   list of pages to build
+vercel.json                      clean URLs (no .html) + temporary / redirect
 ```
+
+## Adding a page
+
+Pages are flat files at the repo root (no folder per page).
+
+1. Copy an existing page, e.g. `quality-and-manufacturing.html` → `leadership.html`, and replace the sections between the header and footer.
+2. Add it to `build.rollupOptions.input` in `vite.config.js`.
+3. It's served at `/leadership` (Vercel `cleanUrls`). Update nav links that should point to it.
+
+The header and footer are copied into each page, so nav/footer changes need to be made in every page file.
 
 ## Run locally
 
@@ -25,7 +38,7 @@ npm install
 npm run dev
 ```
 
-Open the URL Vite prints (default http://localhost:5173).
+Open http://localhost:5173/quality-and-manufacturing.
 
 ## Build
 
