@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon &#194;&#183; water" clip-path="url(#clip0_0_4)">
+<path id="Vector" d="M39.5 20C39.5 30.7696 30.7696 39.5 20 39.5C9.23045 39.5 0.5 30.7696 0.5 20C0.5 9.23045 9.23045 0.5 20 0.5C30.7696 0.5 39.5 9.23045 39.5 20Z" stroke="#18892C" stroke-opacity="0.3"/>
+<g id="Group">
+<path id="Vector_2" d="M20 11.5C20 11.5 14.5 17.8 14.5 21.6C14.5 23.0587 15.0795 24.4576 16.1109 25.4891C17.1424 26.5205 18.5413 27.1 20 27.1C21.4587 27.1 22.8576 26.5205 23.8891 25.4891C24.9205 24.4576 25.5 23.0587 25.5 21.6C25.5 17.8 20 11.5 20 11.5Z" stroke-width="1.4" stroke-linejoin="round" stroke="#18892C"/>
+<path id="Vector_3" d="M17.5 22.5C17.5 23.163 17.7634 23.7989 18.2322 24.2678C18.7011 24.7366 19.337 25 20 25" stroke-width="1.4" stroke-linecap="round" stroke="#18892C"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_4">
+<rect width="40" height="40" fill="white"/>
+</clipPath>
+</defs>
+</svg>

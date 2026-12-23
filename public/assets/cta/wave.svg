@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1320" height="33.1695" viewBox="0 0 1320 33.1695" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 1597882859">
+<path id="Union" d="M783.263 0C752.424 3.10536 685.135 13.4566 662.695 30.0186C640.254 13.4566 578.051 0.706167 543.111 0.706055L662.695 0H783.263Z" fill="#EC2127"/>
+<path id="Vector 34" d="M0 5.22172H555.5C607.947 5.22172 626.27 12.0372 660.526 29.0591C660.84 29.2152 661.202 29.2086 661.5 29.0235C673.08 21.8288 709.829 5.22172 767.282 5.22172H1320" stroke-width="8" stroke="url(#paint0_linear_0_4)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_4" x1="-59.5" y1="29.3139" x2="1230.11" y2="-411.804" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FAD706"/>
+<stop offset="1" stop-color="#81BD41"/>
+</linearGradient>
+</defs>
+</svg>
