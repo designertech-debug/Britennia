@@ -445,7 +445,7 @@ body.menu-open { overflow: hidden; }
 .focus__list { display: flex; flex-direction: column; gap: 64px; border-top: 1px solid var(--warm-200); padding-top: 32px; }
 .f-item { position: relative; }
 .f-item::after { content: ''; position: absolute; left: 0; right: 0; bottom: -32px; height: 1px; background: var(--warm-200); }
-.f-item__progress { position: absolute; left: 0; bottom: -32.5px; height: 2px; width: 0; background: var(--grey-500); z-index: 1; display: none; pointer-events: none; }
+.f-item__progress { position: absolute; left: 0; bottom: -32.5px; height: 2px; width: 0; background: var(--red); z-index: 1; display: none; pointer-events: none; }
 .f-item.is-active .f-item__progress { display: block; }
 .f-item__head { display: flex; align-items: center; gap: 24px; width: 100%; text-align: left; }
 .f-item__icon { flex: none; width: 40px; height: 40px; }
@@ -712,7 +712,7 @@ body.menu-open { overflow: hidden; }
   .hero::after { content: ''; position: absolute; left: 0; right: 0; top: 0; height: calc(606.4 / 375 * 100vw); background: linear-gradient(180deg, rgba(0, 0, 0, 0) 45%, rgba(0, 0, 0, 0.35) 95%); -webkit-mask: url('/assets/banner/hero-mobile.webp') top / 100% 100% no-repeat; mask: url('/assets/banner/hero-mobile.webp') top / 100% 100% no-repeat; mask-mode: alpha; z-index: 1; pointer-events: none; } /* fade clipped to the photo's curved shape */
   .hero__img { top: 0; width: 100%; height: auto; object-fit: initial; }
   .hero__wave { top: calc(578 / 375 * 100vw); bottom: auto; width: 100%; height: auto; transform: none; z-index: 2; }
-  .hero__copy { left: 16px; right: 16px; width: auto; top: calc(373 / 375 * 100vw); bottom: auto; gap: 20px; z-index: 2; }
+  .hero__copy { left: 16px; right: 16px; width: auto; top: calc(435 / 375 * 100vw); bottom: auto; gap: 20px; z-index: 2; }
   .hero__copy .eyebrow { font-size: 12px; }
   .hero__copy .eyebrow { margin-bottom: -4px; letter-spacing: 0.12em; }
   .hero__copy .h2 { font-size: 28px; line-height: 1.3; }

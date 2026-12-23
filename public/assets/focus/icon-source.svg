@@ -1,14 +1,14 @@
 <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g id="Icon &#194;&#183; source" clip-path="url(#clip0_0_15)">
-<path id="Vector" d="M39.5 20C39.5 30.7696 30.7696 39.5 20 39.5C9.23045 39.5 0.5 30.7696 0.5 20C0.5 9.23045 9.23045 0.5 20 0.5C30.7696 0.5 39.5 9.23045 39.5 20Z" stroke="#18892C" stroke-opacity="0.3"/>
+<g id="Icon &#194;&#183; source" clip-path="url(#clip0_0_4)">
+<path id="Vector" d="M39.5 20C39.5 30.7696 30.7696 39.5 20 39.5C9.23045 39.5 0.5 30.7696 0.5 20C0.5 9.23045 9.23045 0.5 20 0.5C30.7696 0.5 39.5 9.23045 39.5 20Z" stroke="#EC2127" stroke-opacity="0.3"/>
 <g id="Group">
-<path id="Vector_2" d="M20 28V17" stroke-width="1.4" stroke-linecap="round" stroke="#18892C"/>
-<path id="Vector_3" d="M20 20C16 20 14 17.5 14 14C18 14 20 16.5 20 20ZM20 23C24 23 26 20.5 26 17C22 17 20 19.5 20 23Z" stroke-width="1.4" stroke-linejoin="round" stroke="#18892C"/>
-<path id="Vector_4" d="M16 28H24" stroke-width="1.4" stroke-linecap="round" stroke="#18892C"/>
+<path id="Vector_2" d="M20 28V17" stroke-width="1.4" stroke-linecap="round" stroke="#EC2127"/>
+<path id="Vector_3" d="M20 20C16 20 14 17.5 14 14C18 14 20 16.5 20 20ZM20 23C24 23 26 20.5 26 17C22 17 20 19.5 20 23Z" stroke-width="1.4" stroke-linejoin="round" stroke="#EC2127"/>
+<path id="Vector_4" d="M16 28H24" stroke-width="1.4" stroke-linecap="round" stroke="#EC2127"/>
 </g>
 </g>
 <defs>
-<clipPath id="clip0_0_15">
+<clipPath id="clip0_0_4">
 <rect width="40" height="40" fill="white"/>
 </clipPath>
 </defs>
